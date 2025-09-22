@@ -1,0 +1,50 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2em;
+  max-width: 600px;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(255,255,255,0.7);
+  animation: pulse 2s infinite;
+  line-height: 1.5;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Efek hati berjatuhan */
+.heart {
+  position: absolute;
+  top: -10px;
+  font-size: 20px;
+  color: #ff1744;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
